@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الغزال كلين | خدمات التنظيف ومكافحة الحشرات</title>
+<meta name="description" content="الغزال كلين لتنظيف المنازل والكنب والسجاد والستائر والخزانات والتعقيم ومكافحة الحشرات في جميع أنحاء الإمارات.">
+
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;
+ font-family:Tahoma,Arial,sans-serif;
+ color:#24382b;
+ background:#f6faf6;
+ line-height:1.9;
+}
+header{
+ background:#fff;
+ padding:15px 6%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:12px;
+ flex-wrap:wrap;
+ box-shadow:0 3px 12px #183d2510;
+}
+.logo{font-size:23px;font-weight:bold;color:#207440}
+.btn{
+ display:inline-block;
+ text-decoration:none;
+ color:#fff;
+ background:#247b43;
+ padding:10px 20px;
+ border-radius:8px;
+ margin:5px;
+ font-weight:bold;
+}
+.wa{background:#20a75a}
+.hero{
+ text-align:center;
+ padding:65px 20px;
+ background:linear-gradient(135deg,#dff1e3,#fff 75%);
+}
+.hero h1{
+ color:#176536;
+ font-size:clamp(26px,4vw,38px);
+ margin:0 0 15px;
+}
+.hero p{font-size:17px;margin:8px auto;max-width:650px}
+section{padding:45px 6%;text-align:center}
+.section-title{font-size:29px;color:#176536;margin:0 0 8px}
+.section-intro{margin:0 auto 25px;max-width:650px}
+.services{
+ display:grid;
+ grid-template-columns:repeat(3,minmax(0,1fr));
+ gap:20px;
+ width:100%;
+}
+.card{
+ background:#fff;
+ border:1px solid #dcebe0;
+ border-radius:15px;
+ padding:25px 18px;
+ box-shadow:0 5px 16px #173c2410;
+ min-width:0;
+}
+.emoji{font-size:42px;line-height:1.5}
+.card h3{color:#247744;font-size:20px;margin:8px 0}
+.card p{margin:0;color:#526157;font-size:15px}
+.about{background:#e8f4ea}
+.benefits{
+ display:grid;
+ grid-template-columns:repeat(3,minmax(0,1fr));
+ gap:15px;
+ margin:25px auto;
+}
+.benefit{
+ background:#fff;
+ border-radius:12px;
+ padding:18px 12px;
+ border:1px solid #dcebe0;
+}
+.contact{background:#fff}
+footer{
+ background:#174f2d;
+ color:white;
+ text-align:center;
+ padding:28px 15px;
+}
+footer p{margin:5px 0}
+.credit{
+ direction:ltr;
+ font-size:15px;
+ color:#d5ead9;
+ margin-top:16px;
+ letter-spacing:1px;
+}
+@media(max-width:750px){
+ .services{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .benefits{grid-template-columns:1fr}
+ section{padding:35px 16px}
+ header{padding:14px 16px}
+ .logo{font-size:20px}
+ .card{padding:18px 10px}
+ .card h3{font-size:17px}
+ .card p{font-size:14px}
+}
+@media(max-width:400px){
+ .services{grid-template-columns:1fr}
+ .hero{padding:45px 16px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">🌿 الغزال كلين</div>
+ <a class="btn wa" href="https://wa.me/971527008683" target="_blank" rel="noopener">
+  تواصل واتساب
+ </a>
+</header>
+
+<main>
+
+<div class="hero">
+ <h1>الغزال كلين لخدمات التنظيف</h1>
+ <p><strong>نظافة تليق ببيتك ✨</strong></p>
+ <p>
+  بنقدم خدمات تنظيف المنازل والكنب والسجاد والستائر والخزانات،
+  بالإضافة إلى التعقيم ومكافحة الحشرات في جميع أنحاء الإمارات.
+ </p>
+ <a class="btn wa" href="https://wa.me/971527008683" target="_blank" rel="noopener">
+  احجز عبر واتساب
+ </a>
+ <a class="btn" href="tel:+971527008683">اتصل بنا</a>
+</div>
+
+<section id="services">
+ <h2 class="section-title">خدماتنا</h2>
+ <p class="section-intro">
+  نهتم بنظافة منزلك من أول تفصيلة لآخر تفصيلة، ونساعدك تحافظ على مكان نظيف ومريح.
+ </p>
+
+ <div class="services">
+
+  <article class="card">
+   <div class="emoji">🏠</div>
+   <h3>تنظيف المنازل</h3>
+   <p>تنظيف شامل للمنازل والشقق مع الاهتمام بالأرضيات والغرف والمطابخ والحمامات.</p>
+  </article>
+
+  <article class="card">
+   <div class="emoji">🛋️</div>
+   <h3>تنظيف الكنب والمجالس</h3>
+   <p>العناية بالكنب والمجالس وإزالة الأوساخ حسب نوع القماش واحتياجه.</p>
+  </article>
+
+  <article class="card">
+   <div class="emoji">🧹</div>
+   <h3>تنظيف السجاد والموكيت</h3>
+   <p>تنظيف السجاد والموكيت والاهتمام بالتفاصيل للحصول على مظهر أنظف.</p>
+  </article>
+
+  <article class="card">
+   <div class="emoji">🪟</div>
+   <h3>تنظيف الستائر</h3>
+   <p>خدمات العناية بالستائر وتنظيفها بما يناسب نوعها.</p>
+  </article>
+
+  <article class="card">
+   <div class="emoji">💧</div>
+   <h3>تنظيف الخزانات</h3>
+   <p>خدمات تنظيف خزانات المياه والاهتمام بنظافتها.</p>
+  </article>
+
+  <article class="card">
+   <div class="emoji">✨</div>
+   <h3>التعقيم والتطهير</h3>
+   <p>خدمات التعقيم للمنازل والمساحات للمساعدة في الحفاظ على بيئة نظيفة.</p>
+  </article>
+
+  <article class="card">
+   <div class="emoji">🐜</div>
+   <h3>مكافحة الحشرات</h3>
+   <p>خدمات مكافحة الحشرات وفقًا لنوع المشكلة واحتياجات المكان.</p>
+  </article>
+
+ </div>
+</section>
+
+<section class="about">
+ <h2 class="section-title">ليه تختار الغزال كلين؟</h2>
+ <p>اهتمام بالتفاصيل وخدمات متنوعة وسهولة في التواصل والحجز.</p>
+
+ <div class="benefits">
+  <div class="benefit">🏡<br><strong>خدمات متنوعة</strong><br>للمنازل والمجالس والسجاد.</div>
+  <div class="benefit">🌿<br><strong>اهتمام بالنظافة</strong><br>عناية بالتفاصيل في كل خدمة.</div>
+  <div class="benefit">📍<br><strong>جميع أنحاء الإمارات</strong><br>تواصل معنا للاستفسار عن منطقتك.</div>
+ </div>
+
+ <a class="btn wa" href="https://wa.me/971527008683" target="_blank" rel="noopener">
+  اطلب خدمتك الآن
+ </a>
+</section>
+
+<section class="contact" id="contact">
+ <h2 class="section-title">تواصل معنا</h2>
+ <p>للحجز والاستفسار عن خدمات الغزال كلين، تواصلي معنا مباشرة.</p>
+ <p><strong>رقم الهاتف: 0527008683</strong></p>
+ <a class="btn wa" href="https://wa.me/971527008683" target="_blank" rel="noopener">
+  راسلنا على واتساب
+ </a>
+ <a class="btn" href="tel:+971527008683">اتصل الآن</a>
+</section>
+
+</main>
+
+<footer>
+ <h3>الغزال كلين لخدمات التنظيف ومكافحة الحشرات</h3>
+ <p>نخدم جميع أنحاء الإمارات</p>
+ <p>جميع الحقوق محفوظة © الغزال كلين</p>
+ <div class="credit">Made by Yasmeen</div>
+</footer>
+
+</body>
+</html>
